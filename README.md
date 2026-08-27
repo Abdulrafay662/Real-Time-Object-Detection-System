@@ -16,4 +16,4 @@ A robust computer vision application built using Python, OpenCV, and YOLOv8 for 
 ## 💻 How to Run Locally
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/Abdulrafay662/Object-Detection-System.git](https://github.com/Abdulrafay662/Object-Detection-System.git)
+   https://github.com/Abdulrafay662/Real-Time-Object-Detection-System.git
